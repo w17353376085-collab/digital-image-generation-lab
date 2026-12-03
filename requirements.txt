@@ -1,0 +1,9 @@
+torch
+diffusers
+accelerate
+safetensors
+numpy
+Pillow
+matplotlib
+httpx[socks]
+transformers>=5

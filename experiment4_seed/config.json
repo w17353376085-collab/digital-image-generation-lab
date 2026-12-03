@@ -1,0 +1,17 @@
+{
+  "selected_factor": "random_seed",
+  "baseline_seed": 42,
+  "changed_seed": 123,
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "model_variant": "fp16",
+  "prompt": "A watercolor painting of a red apple on a wooden table beside a window.",
+  "prompt_translation": "窗边的木桌上放着一个红苹果，水彩画风格。",
+  "negative_prompt": "",
+  "width": 512,
+  "height": 512,
+  "num_inference_steps": 30,
+  "guidance_scale": 7.5,
+  "scheduler": "DDIMScheduler",
+  "eta": 0.0
+}

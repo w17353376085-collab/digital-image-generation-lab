@@ -1,0 +1,15 @@
+.venv/
+.cache/
+models/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+input.png
+results/
+results_mean/
+*.pt
+*.ckpt
+*.safetensors

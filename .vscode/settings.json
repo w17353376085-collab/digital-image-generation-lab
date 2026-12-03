@@ -1,0 +1,14 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "files.exclude": {
+    "**/__pycache__": true,
+    ".cache": true,
+    ".venv": true
+  },
+  "search.exclude": {
+    ".cache": true,
+    ".venv": true
+  }
+}
